@@ -1,6 +1,6 @@
 # Rust version = rust-toolchain.toml, runtime trixie-slim, fixed non-root user. No TLS libraries:
 # plain MQTT on the LAN.
-FROM rust:1.99.1-slim-trixie AS builder
+FROM rust:1.100.0-slim-trixie AS builder
 
 WORKDIR /app
 
